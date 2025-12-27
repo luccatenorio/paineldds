@@ -1,0 +1,7 @@
+{
+  "name": "Drive Dream Sales",
+  "description": "Painel gerenciador de anúncios de veículos com disparos automáticos para comunidades VIP.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
